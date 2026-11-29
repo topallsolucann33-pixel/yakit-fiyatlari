@@ -1,11 +1,11 @@
 {
-  "updatedAt": "2026-11-29T12:44:08.740Z",
+  "updatedAt": "2026-11-29T21:30:51.338Z",
   "expectations": {
     "benzin": {
       "type": "zam",
       "amount": null,
       "headline": "1 Aralık'ta akaryakıta rekor zam bekleniyor",
-      "detail": "BirGün haberine göre, 1 Aralık'ta akaryakıt fiyatlarına rekor bir zam gelmesi bekleniyor. Bu zam, benzin fiyatlarını da etkileyebilir.",
+      "detail": "BirGün haberine göre, 1 Aralık'ta elektrik ve doğalgaz tarifeleriyle birlikte akaryakıta rekor bir zam geleceği belirtiliyor.",
       "source": "Birgün",
       "url": "https://www.birgun.net/ekonomi"
     },
@@ -13,7 +13,7 @@
       "type": "zam",
       "amount": null,
       "headline": "1 Aralık'ta akaryakıta rekor zam bekleniyor",
-      "detail": "BirGün haberine göre, 1 Aralık'ta akaryakıt fiyatlarına rekor bir zam gelmesi bekleniyor. Bu zam, motorin fiyatlarını da etkileyebilir.",
+      "detail": "BirGün haberine göre, 1 Aralık'ta elektrik ve doğalgaz tarifeleriyle birlikte akaryakıta rekor bir zam geleceği belirtiliyor.",
       "source": "Birgün",
       "url": "https://www.birgun.net/ekonomi"
     },
@@ -21,7 +21,7 @@
       "type": "zam",
       "amount": null,
       "headline": "1 Aralık'ta akaryakıta rekor zam bekleniyor",
-      "detail": "BirGün haberine göre, 1 Aralık'ta akaryakıt fiyatlarına rekor bir zam gelmesi bekleniyor. Otogaz fiyatlarının da bu zamdan etkilenme ihtimali bulunuyor.",
+      "detail": "BirGün haberine göre, 1 Aralık'ta elektrik ve doğalgaz tarifeleriyle birlikte akaryakıta rekor bir zam geleceği belirtiliyor.",
       "source": "Birgün",
       "url": "https://www.birgun.net/ekonomi"
     }
