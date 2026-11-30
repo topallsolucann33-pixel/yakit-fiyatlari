@@ -1,29 +1,29 @@
 {
-  "updatedAt": "2026-11-30T02:40:51.569Z",
+  "updatedAt": "2026-11-30T14:40:02.182Z",
   "expectations": {
     "benzin": {
       "type": "zam",
       "amount": null,
-      "headline": "1 Aralık'ta akaryakıta rekor zam bekleniyor",
-      "detail": "1 Aralık tarihinde elektrik ve doğalgaz tarifeleriyle birlikte akaryakıt fiyatlarına rekor bir zam geleceği belirtiliyor.",
-      "source": "Birgün",
-      "url": "https://www.birgun.net/ekonomi"
+      "headline": "Benzine zam beklentisi yolda",
+      "detail": "1 gün önce yayınlanan habere göre benzin için zam beklentisi bulunuyor, ancak miktarı henüz netleşmedi.",
+      "source": "Bigpara (Hürriyet)",
+      "url": "https://bigpara.hurriyet.com.tr/ekonomi-haberleri/"
     },
     "motorin": {
-      "type": "zam",
+      "type": "indirim",
       "amount": null,
-      "headline": "1 Aralık'ta akaryakıta rekor zam bekleniyor",
-      "detail": "1 Aralık tarihinde elektrik ve doğalgaz tarifeleriyle birlikte akaryakıt fiyatlarına rekor bir zam geleceği belirtiliyor.",
-      "source": "Birgün",
-      "url": "https://www.birgun.net/ekonomi"
+      "headline": "Motorine 26 Kasım'da indirim yapıldı",
+      "detail": "2 gün önce yayınlanan habere göre 26 Kasım'da motorine indirim geldi ve akaryakıt tabelaları değişti, miktarı belirtilmedi.",
+      "source": "Bigpara (Hürriyet)",
+      "url": "https://bigpara.hurriyet.com.tr/ekonomi-haberleri/"
     },
     "otogaz": {
-      "type": "zam",
+      "type": "yok",
       "amount": null,
-      "headline": "1 Aralık'ta akaryakıta rekor zam bekleniyor",
-      "detail": "1 Aralık tarihinde elektrik ve doğalgaz tarifeleriyle birlikte akaryakıt fiyatlarına rekor bir zam geleceği belirtiliyor.",
-      "source": "Birgün",
-      "url": "https://www.birgun.net/ekonomi"
+      "headline": "Otogaz için güncel haber yok",
+      "detail": "Sağlanan metinlerde otogaz (LPG) ile ilgili herhangi bir zam veya indirim haberi bulunmamaktadır.",
+      "source": "Bigpara (Hürriyet)",
+      "url": "https://bigpara.hurriyet.com.tr/ekonomi-haberleri/"
     }
   }
 }
