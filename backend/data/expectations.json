@@ -1,27 +1,27 @@
 {
-  "updatedAt": "2026-11-30T14:40:02.182Z",
+  "updatedAt": "2026-12-01T04:21:08.600Z",
   "expectations": {
     "benzin": {
       "type": "zam",
       "amount": null,
-      "headline": "Benzine zam beklentisi yolda",
-      "detail": "1 gün önce yayınlanan habere göre benzin için zam beklentisi bulunuyor, ancak miktarı henüz netleşmedi.",
+      "headline": "Benzine zam beklentisi gündemde",
+      "detail": "2 gün önceki habere göre, benzine zam gelip gelmeyeceği ve miktarı belirsizliğini koruyor. ÖTV zammı da gündemde.",
       "source": "Bigpara (Hürriyet)",
       "url": "https://bigpara.hurriyet.com.tr/ekonomi-haberleri/"
     },
     "motorin": {
-      "type": "indirim",
+      "type": "zam",
       "amount": null,
-      "headline": "Motorine 26 Kasım'da indirim yapıldı",
-      "detail": "2 gün önce yayınlanan habere göre 26 Kasım'da motorine indirim geldi ve akaryakıt tabelaları değişti, miktarı belirtilmedi.",
+      "headline": "Motorine zam yolda mı? Beklentiler artıyor",
+      "detail": "2 gün önceki habere göre, motorine zam gelip gelmeyeceği merak ediliyor. 3 gün önce ise motorine indirim gelmişti.",
       "source": "Bigpara (Hürriyet)",
       "url": "https://bigpara.hurriyet.com.tr/ekonomi-haberleri/"
     },
     "otogaz": {
       "type": "yok",
       "amount": null,
-      "headline": "Otogaz için güncel haber yok",
-      "detail": "Sağlanan metinlerde otogaz (LPG) ile ilgili herhangi bir zam veya indirim haberi bulunmamaktadır.",
+      "headline": "Otogaz için güncel haber bulunamadı",
+      "detail": "Verilen metinlerde otogaz (LPG) ile ilgili herhangi bir zam veya indirim bilgisi yer almamaktadır.",
       "source": "Bigpara (Hürriyet)",
       "url": "https://bigpara.hurriyet.com.tr/ekonomi-haberleri/"
     }
