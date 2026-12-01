@@ -1,29 +1,29 @@
 {
-  "updatedAt": "2026-12-01T09:54:05.302Z",
+  "updatedAt": "2026-12-01T22:00:39.398Z",
   "expectations": {
     "benzin": {
       "type": "zam",
       "amount": null,
-      "headline": "Benzin ve motorine ÖTV zammı",
-      "detail": "Resmi Gazete'de yayımlanan kararla benzin ve motorine ÖTV zammı geldi.",
-      "source": "Birgün",
-      "url": "https://www.birgun.net/ekonomi"
+      "headline": "Benzin fiyatlarına zam geldi",
+      "detail": "Habertürk'ten alınan bilgiye göre benzin fiyatlarına zam yapıldığı belirtiliyor.",
+      "source": "Habertürk",
+      "url": "https://www.haberturk.com/ekonomi"
     },
     "motorin": {
       "type": "zam",
       "amount": null,
-      "headline": "Benzin ve motorine ÖTV zammı",
-      "detail": "Resmi Gazete'de yayımlanan kararla benzin ve motorine ÖTV zammı geldi.",
-      "source": "Birgün",
-      "url": "https://www.birgun.net/ekonomi"
+      "headline": "Motorin fiyatlarına zam geldi",
+      "detail": "Habertürk'ten alınan bilgiye göre motorin fiyatlarına zam yapıldığı belirtiliyor.",
+      "source": "Habertürk",
+      "url": "https://www.haberturk.com/ekonomi"
     },
     "otogaz": {
-      "type": "indirim",
+      "type": "yok",
       "amount": null,
-      "headline": "LPG'ye indirim bekleniyor",
-      "detail": "LPG fiyatlarında indirim beklentisi var, gözler perşembe günü yapılacak açıklamalarda.",
-      "source": "Birgün",
-      "url": "https://www.birgun.net/ekonomi"
+      "headline": "Otogaz ile ilgili haber yok",
+      "detail": "Verilen metin parçalarında otogaz (LPG) fiyatlarına ilişkin herhangi bir zam veya indirim bilgisi bulunmamaktadır.",
+      "source": "Habertürk",
+      "url": "https://www.haberturk.com/ekonomi"
     }
   }
 }
