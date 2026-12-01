@@ -1,29 +1,29 @@
 {
-  "updatedAt": "2026-12-01T04:21:08.600Z",
+  "updatedAt": "2026-12-01T09:54:05.302Z",
   "expectations": {
     "benzin": {
       "type": "zam",
       "amount": null,
-      "headline": "Benzine zam beklentisi gündemde",
-      "detail": "2 gün önceki habere göre, benzine zam gelip gelmeyeceği ve miktarı belirsizliğini koruyor. ÖTV zammı da gündemde.",
-      "source": "Bigpara (Hürriyet)",
-      "url": "https://bigpara.hurriyet.com.tr/ekonomi-haberleri/"
+      "headline": "Benzin ve motorine ÖTV zammı",
+      "detail": "Resmi Gazete'de yayımlanan kararla benzin ve motorine ÖTV zammı geldi.",
+      "source": "Birgün",
+      "url": "https://www.birgun.net/ekonomi"
     },
     "motorin": {
       "type": "zam",
       "amount": null,
-      "headline": "Motorine zam yolda mı? Beklentiler artıyor",
-      "detail": "2 gün önceki habere göre, motorine zam gelip gelmeyeceği merak ediliyor. 3 gün önce ise motorine indirim gelmişti.",
-      "source": "Bigpara (Hürriyet)",
-      "url": "https://bigpara.hurriyet.com.tr/ekonomi-haberleri/"
+      "headline": "Benzin ve motorine ÖTV zammı",
+      "detail": "Resmi Gazete'de yayımlanan kararla benzin ve motorine ÖTV zammı geldi.",
+      "source": "Birgün",
+      "url": "https://www.birgun.net/ekonomi"
     },
     "otogaz": {
-      "type": "yok",
+      "type": "indirim",
       "amount": null,
-      "headline": "Otogaz için güncel haber bulunamadı",
-      "detail": "Verilen metinlerde otogaz (LPG) ile ilgili herhangi bir zam veya indirim bilgisi yer almamaktadır.",
-      "source": "Bigpara (Hürriyet)",
-      "url": "https://bigpara.hurriyet.com.tr/ekonomi-haberleri/"
+      "headline": "LPG'ye indirim bekleniyor",
+      "detail": "LPG fiyatlarında indirim beklentisi var, gözler perşembe günü yapılacak açıklamalarda.",
+      "source": "Birgün",
+      "url": "https://www.birgun.net/ekonomi"
     }
   }
 }
