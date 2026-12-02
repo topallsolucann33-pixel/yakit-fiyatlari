@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-02T12:04:36.938Z",
+  "updatedAt": "2026-12-02T16:45:19.277Z",
   "expectations": {
     "benzin": {
       "type": "indirim",
@@ -13,17 +13,17 @@
       "type": "zam",
       "amount": null,
       "headline": "Motorine zam bekleniyor",
-      "detail": "Akaryakıt fiyatlarının yeniden değişeceği ve motorin grubunda bir fiyat artışı beklendiği bildirildi.",
+      "detail": "Sektör kaynaklarından elde edilen son bilgilere göre motorin fiyatlarında artış bekleniyor.",
       "source": "Birgün",
       "url": "https://www.birgun.net/ekonomi"
     },
     "otogaz": {
-      "type": "indirim",
+      "type": "yok",
       "amount": null,
-      "headline": "LPG'ye indirim haberi son dakika",
-      "detail": "Metinlerde otogaza (LPG) yönelik son dakika indirim haberi olduğu belirtilmektedir ancak net miktar verilmemiştir.",
-      "source": "Bigpara (Hürriyet)",
-      "url": "https://bigpara.hurriyet.com.tr/ekonomi-haberleri/"
+      "headline": "Otogaz fiyatları için bir değişiklik yok",
+      "detail": "Paylaşılan haber metinlerinde otogaz (LPG) fiyatlarına yönelik herhangi bir zam veya indirim bilgisi yer almamaktadır.",
+      "source": "Birgün",
+      "url": "https://www.birgun.net/ekonomi"
     }
   }
 }
