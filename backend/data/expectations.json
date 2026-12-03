@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-03T16:10:27.202Z",
+  "updatedAt": "2026-12-03T20:58:35.352Z",
   "expectations": {
     "benzin": {
       "type": "indirim",
@@ -12,16 +12,16 @@
     "motorin": {
       "type": "zam",
       "amount": null,
-      "headline": "Motorine zam haberi",
-      "detail": "Metinde yer alan manşet bilgilerine göre motorin fiyatlarında artış (zam) yaşandığı belirtilmiştir.",
+      "headline": "Motorine zam yapıldı",
+      "detail": "Haber metnine göre motorin fiyatlarında artış (zam) gerçekleştiği belirtilmiştir.",
       "source": "Habertürk",
       "url": "https://www.haberturk.com/ekonomi"
     },
     "otogaz": {
       "type": "indirim",
       "amount": null,
-      "headline": "LPG'ye indirim haberi",
-      "detail": "Metinde yer alan manşet bilgilerine göre otogaz (LPG) fiyatlarında indirim gerçekleştiği belirtilmiştir.",
+      "headline": "LPG'ye indirim geldi",
+      "detail": "Haber metninde otogaz (LPG) fiyatlarında indirim yapıldığı bilgisi yer almaktadır.",
       "source": "Habertürk",
       "url": "https://www.haberturk.com/ekonomi"
     }
