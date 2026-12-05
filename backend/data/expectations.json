@@ -1,27 +1,27 @@
 {
-  "updatedAt": "2026-12-05T02:52:40.741Z",
+  "updatedAt": "2026-12-05T12:44:04.798Z",
   "expectations": {
     "benzin": {
-      "type": "yok",
+      "type": "zam",
       "amount": null,
-      "headline": "Benzin fiyatları için güncel bir değişiklik yok",
-      "detail": "Paylaşılan haber metinlerinde benzin fiyatlarına yönelik herhangi bir zam veya indirim bilgisi yer almamaktadır.",
-      "source": "Birgün",
-      "url": "https://www.birgun.net/ekonomi"
+      "headline": "Benzin fiyatlarında ÖTV güncellemesi beklentisi",
+      "detail": "Petrol fiyatları ve vergi düzenlemelerinin etkisiyle benzin fiyatlarında önce indirim, ardından ÖTV güncellemesiyle zam bekleniyor.",
+      "source": "NationalTurk",
+      "url": "https://www.nationalturk.com/ekonomi/"
     },
     "motorin": {
-      "type": "yok",
+      "type": "indirim",
       "amount": null,
-      "headline": "Motorin fiyatları için güncel bir değişiklik yok",
-      "detail": "Paylaşılan haber metinlerinde motorin fiyatlarına yönelik herhangi bir zam veya indirim bilgisi yer almamaktadır.",
+      "headline": "Motorine indirim bekleniyor",
+      "detail": "Sektör kaynaklarından edinilen son bilgilere göre motorin grubunda indirim beklentisi bulunmaktadır.",
       "source": "Birgün",
       "url": "https://www.birgun.net/ekonomi"
     },
     "otogaz": {
       "type": "yok",
       "amount": null,
-      "headline": "Otogaz fiyatları için güncel bir değişiklik yok",
-      "detail": "Metin içerisinde EPDK'nın 2027 yılı petrol ve LPG gelir paylarını belirlediği belirtilmiş ancak otogaz fiyatlarına dair bir zam veya indirim haberi bulunmamaktadır.",
+      "headline": "Otogaz fiyatı için değişiklik yok",
+      "detail": "Metinde otogaz (LPG) fiyatları ile ilgili herhangi bir fiyat değişimi haberi yer almamaktadır.",
       "source": "Birgün",
       "url": "https://www.birgun.net/ekonomi"
     }
