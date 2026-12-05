@@ -1,29 +1,29 @@
 {
-  "updatedAt": "2026-12-04T21:45:14.079Z",
+  "updatedAt": "2026-12-05T02:52:40.741Z",
   "expectations": {
     "benzin": {
-      "type": "indirim",
+      "type": "yok",
       "amount": null,
-      "headline": "Benzine indirim beklentisi",
-      "detail": "Petrol fiyatları, döviz kuru ve vergi düzenlemelerinin etkisiyle benzinde indirim bekleniyor.",
-      "source": "NationalTurk",
-      "url": "https://www.nationalturk.com/ekonomi/"
+      "headline": "Benzin fiyatları için güncel bir değişiklik yok",
+      "detail": "Paylaşılan haber metinlerinde benzin fiyatlarına yönelik herhangi bir zam veya indirim bilgisi yer almamaktadır.",
+      "source": "Birgün",
+      "url": "https://www.birgun.net/ekonomi"
     },
     "motorin": {
-      "type": "zam",
+      "type": "yok",
       "amount": null,
-      "headline": "Motorine dev zam haberi",
-      "detail": "Petrol fiyatları, döviz kuru ve vergi düzenlemeleri doğrultusunda motorine zam gelmesi bekleniyor.",
-      "source": "NationalTurk",
-      "url": "https://www.nationalturk.com/ekonomi/"
+      "headline": "Motorin fiyatları için güncel bir değişiklik yok",
+      "detail": "Paylaşılan haber metinlerinde motorin fiyatlarına yönelik herhangi bir zam veya indirim bilgisi yer almamaktadır.",
+      "source": "Birgün",
+      "url": "https://www.birgun.net/ekonomi"
     },
     "otogaz": {
       "type": "yok",
       "amount": null,
-      "headline": "Otogaz Fiyatlarında Değişiklik Yok",
-      "detail": "Paylaşılan metinlerde otogaz (LPG) fiyatları için herhangi bir güncel zam veya indirim bilgisi yer almamaktadır.",
-      "source": "Bigpara (Hürriyet)",
-      "url": "https://bigpara.hurriyet.com.tr/ekonomi-haberleri/"
+      "headline": "Otogaz fiyatları için güncel bir değişiklik yok",
+      "detail": "Metin içerisinde EPDK'nın 2027 yılı petrol ve LPG gelir paylarını belirlediği belirtilmiş ancak otogaz fiyatlarına dair bir zam veya indirim haberi bulunmamaktadır.",
+      "source": "Birgün",
+      "url": "https://www.birgun.net/ekonomi"
     }
   }
 }
