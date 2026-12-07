@@ -1,19 +1,19 @@
 {
-  "updatedAt": "2026-12-06T21:34:24.916Z",
+  "updatedAt": "2026-12-07T02:28:24.434Z",
   "expectations": {
     "benzin": {
       "type": "indirim",
       "amount": null,
-      "headline": "Benzine indirim beklentisi",
-      "detail": "Petrol fiyatları, döviz kuru ve vergi düzenlemelerinin etkisiyle benzine indirim yapılması bekleniyor.",
+      "headline": "Benzine indirim bekleniyor",
+      "detail": "Petrol fiyatları, döviz kuru ve vergi düzenlemelerinin etkisiyle benzinde indirim yapılması bekleniyor.",
       "source": "NationalTurk",
       "url": "https://www.nationalturk.com/ekonomi/"
     },
     "motorin": {
       "type": "indirim",
       "amount": null,
-      "headline": "Motorine indirim bekleniyor",
-      "detail": "Sektör kaynaklarından elde edilen bilgilere göre motorin grubunda indirim bekleniyor.",
+      "headline": "Motorine indirim beklentisi",
+      "detail": "Sektör kaynaklarından edinilen bilgilere göre motorin grubunda indirim bekleniyor.",
       "source": "Birgün",
       "url": "https://www.birgun.net/ekonomi"
     },
@@ -21,7 +21,7 @@
       "type": "yok",
       "amount": null,
       "headline": "Otogaz fiyatlarında değişiklik yok",
-      "detail": "Metinde otogaz fiyatlarına dair herhangi bir zam veya indirim bilgisi yer almamaktadır.",
+      "detail": "Metinde otogaz (LPG) fiyatları ile ilgili güncel bir zam veya indirim haberi bulunmuyor.",
       "source": "Birgün",
       "url": "https://www.birgun.net/ekonomi"
     }
