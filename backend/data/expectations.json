@@ -1,29 +1,29 @@
 {
-  "updatedAt": "2026-12-09T00:26:55.412Z",
+  "updatedAt": "2026-12-09T05:38:37.582Z",
   "expectations": {
     "benzin": {
       "type": "indirim",
       "amount": null,
       "headline": "Benzine indirim beklentisi",
-      "detail": "Petrol fiyatları, döviz kuru ve vergi düzenlemelerinin etkisiyle benzine indirim bekleniyor.",
+      "detail": "Petrol fiyatları, döviz kuru ve vergi düzenlemelerinin etkisiyle benzinde indirim bekleniyor.",
       "source": "NationalTurk",
       "url": "https://www.nationalturk.com/ekonomi/"
     },
     "motorin": {
       "type": "indirim",
       "amount": null,
-      "headline": "Motorin fiyatlarına indirim haberi",
-      "detail": "Haber akışında motorin fiyatları için bir indirim beklentisi veya indirimin gerçekleştiği bilgisi paylaşılmıştır.",
-      "source": "Habertürk",
-      "url": "https://www.haberturk.com/ekonomi"
+      "headline": "Motorine dev indirim haberi",
+      "detail": "Haber başlıklarında motorine (mazota) dev indirim olduğu belirtilmektedir ancak net tutar verilmemiştir.",
+      "source": "Bigpara (Hürriyet)",
+      "url": "https://bigpara.hurriyet.com.tr/ekonomi-haberleri/"
     },
     "otogaz": {
       "type": "yok",
       "amount": null,
-      "headline": "Otogaz fiyatlarında değişiklik bulunmuyor",
-      "detail": "Metinde otogaz (LPG) fiyatlarına dair herhangi bir zam ya da indirim haberi yer almamaktadır.",
-      "source": "Habertürk",
-      "url": "https://www.haberturk.com/ekonomi"
+      "headline": "Otogaz fiyatları için bilgi bulunmuyor",
+      "detail": "Paylaşılan metin parçalarında otogaz (LPG) ile ilgili herhangi bir fiyat değişikliği yer almamaktadır.",
+      "source": "Bigpara (Hürriyet)",
+      "url": "https://bigpara.hurriyet.com.tr/ekonomi-haberleri/"
     }
   }
 }
