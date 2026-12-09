@@ -1,11 +1,11 @@
 {
-  "updatedAt": "2026-12-09T05:38:37.582Z",
+  "updatedAt": "2026-12-09T17:26:59.326Z",
   "expectations": {
     "benzin": {
-      "type": "indirim",
+      "type": "zam",
       "amount": null,
-      "headline": "Benzine indirim beklentisi",
-      "detail": "Petrol fiyatları, döviz kuru ve vergi düzenlemelerinin etkisiyle benzinde indirim bekleniyor.",
+      "headline": "Akaryakıtta önce indirim sonra zam beklentisi",
+      "detail": "Sürücüleri önce indirim, ardından ÖTV güncellemesiyle zam bekliyor.",
       "source": "NationalTurk",
       "url": "https://www.nationalturk.com/ekonomi/"
     },
@@ -13,15 +13,15 @@
       "type": "indirim",
       "amount": null,
       "headline": "Motorine dev indirim haberi",
-      "detail": "Haber başlıklarında motorine (mazota) dev indirim olduğu belirtilmektedir ancak net tutar verilmemiştir.",
+      "detail": "Haber metinlerinde motorine (mazota) yönelik dev bir indirim olduğu belirtilmektedir.",
       "source": "Bigpara (Hürriyet)",
       "url": "https://bigpara.hurriyet.com.tr/ekonomi-haberleri/"
     },
     "otogaz": {
       "type": "yok",
       "amount": null,
-      "headline": "Otogaz fiyatları için bilgi bulunmuyor",
-      "detail": "Paylaşılan metin parçalarında otogaz (LPG) ile ilgili herhangi bir fiyat değişikliği yer almamaktadır.",
+      "headline": "Otogaz fiyatları için değişiklik yok",
+      "detail": "Metinde otogaz (LPG) ile ilgili herhangi bir fiyat değişikliği bilgisi bulunmuyor.",
       "source": "Bigpara (Hürriyet)",
       "url": "https://bigpara.hurriyet.com.tr/ekonomi-haberleri/"
     }
