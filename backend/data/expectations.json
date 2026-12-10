@@ -1,29 +1,29 @@
 {
-  "updatedAt": "2026-12-10T09:29:17.284Z",
+  "updatedAt": "2026-12-10T19:00:19.833Z",
   "expectations": {
     "benzin": {
       "type": "zam",
       "amount": null,
       "headline": "Benzine zam geliyor",
-      "detail": "Sektör kaynaklarından edinilen bilgiye göre benzin fiyatlarına zam bekleniyor ve artışın bu gece yansıtılması öngörülüyor.",
+      "detail": "Sektör kaynaklarından edinilen bilgiye göre benzin grubuna zam bekleniyor ve bu artışın bu gece yansıtılması öngörülüyor.",
       "source": "Birgün",
       "url": "https://www.birgun.net/ekonomi"
     },
     "motorin": {
-      "type": "yok",
+      "type": "zam",
       "amount": null,
-      "headline": "Motorin fiyatlarında değişiklik yok",
-      "detail": "İlgili haber metninde motorin fiyatları için herhangi bir zam veya indirim bilgisi yer almamaktadır.",
-      "source": "Birgün",
-      "url": "https://www.birgun.net/ekonomi"
+      "headline": "Motorine indirim ve ardından ÖTV zammı bekleniyor",
+      "detail": "Akaryakıt fiyatlarında sürücüleri önce indirim, ardından Özel Tüketim Vergisi güncellemesiyle zam bekliyor.",
+      "source": "NationalTurk",
+      "url": "https://www.nationalturk.com/ekonomi/"
     },
     "otogaz": {
-      "type": "yok",
+      "type": "zam",
       "amount": null,
-      "headline": "Otogaz fiyatlarında değişiklik yok",
-      "detail": "İlgili haber metninde otogaz (LPG) için herhangi bir zam veya indirim duyurusu bulunmamaktadır.",
-      "source": "Birgün",
-      "url": "https://www.birgun.net/ekonomi"
+      "headline": "Otogaza indirim ve ardından ÖTV zammı bekleniyor",
+      "detail": "Akaryakıt fiyatlarında sürücüleri önce indirim, ardından Özel Tüketim Vergisi güncellemesiyle zam bekliyor.",
+      "source": "NationalTurk",
+      "url": "https://www.nationalturk.com/ekonomi/"
     }
   }
 }
