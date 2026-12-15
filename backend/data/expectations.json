@@ -1,29 +1,29 @@
 {
-  "updatedAt": "2026-12-15T11:03:55.964Z",
+  "updatedAt": "2026-12-15T15:22:53.342Z",
   "expectations": {
     "benzin": {
       "type": "indirim",
       "amount": null,
-      "headline": "Benzine indirim haberi",
-      "detail": "Metinde benzin fiyatlarında indirim beklendiği ve gözlerin salı sabahına çevrildiği belirtiliyor.",
-      "source": "Birgün",
-      "url": "https://www.birgun.net/ekonomi"
+      "headline": "Benzine ve motorine bu gece indirim geliyor",
+      "detail": "Haberlere göre bu gece itibarıyla benzine indirim gelmesi bekleniyor. İstanbul, Ankara ve İzmir güncel akaryakıt fiyatları güncelleniyor.",
+      "source": "Bigpara (Hürriyet)",
+      "url": "https://bigpara.hurriyet.com.tr/ekonomi-haberleri/"
     },
     "motorin": {
       "type": "indirim",
       "amount": null,
-      "headline": "Motorine indirim haberi",
-      "detail": "Metinde motorin fiyatlarında indirim beklendiği ve gözlerin salı sabahına çevrildiği belirtiliyor.",
-      "source": "Birgün",
-      "url": "https://www.birgun.net/ekonomi"
+      "headline": "Motorine bu gece indirim haberi",
+      "detail": "Bu gece motorin (mazot) fiyatlarında indirim gerçekleşmesi bekleniyor. Sürücüler güncel pompa fiyatlarını takip ediyor.",
+      "source": "Bigpara (Hürriyet)",
+      "url": "https://bigpara.hurriyet.com.tr/ekonomi-haberleri/"
     },
     "otogaz": {
       "type": "yok",
       "amount": null,
-      "headline": "Otogaz için değişiklik yok",
-      "detail": "Paylaşılan metinlerde otogaz (LPG) ile ilgili herhangi bir zam veya indirim bilgisi yer almıyor.",
-      "source": "Birgün",
-      "url": "https://www.birgun.net/ekonomi"
+      "headline": "Otogaz için güncel indirim veya zam yok",
+      "detail": "Metin içerisinde otogaz (LPG) fiyatlarına yönelik herhangi bir zam veya indirim bilgisi yer almamaktadır.",
+      "source": "Bigpara (Hürriyet)",
+      "url": "https://bigpara.hurriyet.com.tr/ekonomi-haberleri/"
     }
   }
 }
