@@ -1,29 +1,29 @@
 {
-  "updatedAt": "2026-12-14T20:07:35.605Z",
+  "updatedAt": "2026-12-15T11:03:55.964Z",
   "expectations": {
     "benzin": {
-      "type": "yok",
+      "type": "indirim",
       "amount": null,
-      "headline": "Benzin fiyatlarında güncel değişiklik yok",
-      "detail": "Metinde benzin fiyatları ile ilgili herhangi bir zam veya indirim bilgisi yer almamaktadır.",
-      "source": "Habertürk",
-      "url": "https://www.haberturk.com/ekonomi"
+      "headline": "Benzine indirim haberi",
+      "detail": "Metinde benzin fiyatlarında indirim beklendiği ve gözlerin salı sabahına çevrildiği belirtiliyor.",
+      "source": "Birgün",
+      "url": "https://www.birgun.net/ekonomi"
     },
     "motorin": {
       "type": "indirim",
       "amount": null,
-      "headline": "Motorine indirim bekleniyor",
-      "detail": "Haber akışında motorin (mazot) için indirim beklentisi olduğu belirtilmektedir.",
-      "source": "Bigpara (Hürriyet)",
-      "url": "https://bigpara.hurriyet.com.tr/ekonomi-haberleri/"
+      "headline": "Motorine indirim haberi",
+      "detail": "Metinde motorin fiyatlarında indirim beklendiği ve gözlerin salı sabahına çevrildiği belirtiliyor.",
+      "source": "Birgün",
+      "url": "https://www.birgun.net/ekonomi"
     },
     "otogaz": {
       "type": "yok",
       "amount": null,
-      "headline": "Otogaz fiyatlarında güncel değişiklik yok",
-      "detail": "Metinde otogaz fiyatları ile ilgili herhangi bir zam veya indirim bilgisi yer almamaktadır.",
-      "source": "Habertürk",
-      "url": "https://www.haberturk.com/ekonomi"
+      "headline": "Otogaz için değişiklik yok",
+      "detail": "Paylaşılan metinlerde otogaz (LPG) ile ilgili herhangi bir zam veya indirim bilgisi yer almıyor.",
+      "source": "Birgün",
+      "url": "https://www.birgun.net/ekonomi"
     }
   }
 }
