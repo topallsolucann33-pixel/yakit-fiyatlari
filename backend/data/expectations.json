@@ -1,29 +1,29 @@
 {
-  "updatedAt": "2026-12-16T06:51:37.699Z",
+  "updatedAt": "2026-12-16T09:29:19.922Z",
   "expectations": {
     "benzin": {
-      "type": "indirim",
+      "type": "zam",
       "amount": null,
-      "headline": "Benzin ve motorine indirim haberi",
-      "detail": "Metinlerde benzin ve motorin fiyatlarında indirime gidileceği yönünde haberler yer alırken, ÖTV'nin de yeniden belirlendiği belirtilmiştir.",
-      "source": "Birgün",
-      "url": "https://www.birgun.net/ekonomi"
+      "headline": "Benzine indirim ve ÖTV zammı geliyor",
+      "detail": "Akaryakıt fiyatlarında sürücüleri önce indirim, ardından Özel Tüketim Vergisi güncellemesiyle zam bekleniyor.",
+      "source": "NationalTurk",
+      "url": "https://www.nationalturk.com/ekonomi/"
     },
     "motorin": {
       "type": "indirim",
       "amount": null,
-      "headline": "Motorin ve benzine indirim haberi",
-      "detail": "Metinlerde motorin ve benzin fiyatlarında indirime gidileceği yönünde haberler yer alırken, ÖTV'nin de yeniden belirlendiği belirtilmiştir.",
-      "source": "Birgün",
-      "url": "https://www.birgun.net/ekonomi"
+      "headline": "Motorine indirim bekleniyor",
+      "detail": "Sektör kaynaklarından elde edilen bilgilere göre motorin (mazot) için indirim beklentisi bulunuyor.",
+      "source": "Bigpara (Hürriyet)",
+      "url": "https://bigpara.hurriyet.com.tr/ekonomi-haberleri/"
     },
     "otogaz": {
-      "type": "yok",
+      "type": "zam",
       "amount": null,
-      "headline": "Otogaz için güncel haber yok",
-      "detail": "Paylaşılan metin parçasında otogaz (LPG) fiyatlarına dair herhangi bir zam veya indirim bilgisi bulunmamaktadır.",
-      "source": "Birgün",
-      "url": "https://www.birgun.net/ekonomi"
+      "headline": "Otogaza indirim ve ÖTV zammı geliyor",
+      "detail": "Akaryakıt fiyatlarında sürücüleri önce indirim, ardından Özel Tüketim Vergisi güncellemesiyle zam bekleniyor.",
+      "source": "NationalTurk",
+      "url": "https://www.nationalturk.com/ekonomi/"
     }
   }
 }
