@@ -1,29 +1,29 @@
 {
-  "updatedAt": "2026-12-15T23:54:53.298Z",
+  "updatedAt": "2026-12-16T06:51:37.699Z",
   "expectations": {
     "benzin": {
       "type": "indirim",
       "amount": null,
-      "headline": "Benzin ve motorine indirim beklentisi",
-      "detail": "Haberlerde bu gece benzine ve motorine indirim gelebileceği yönünde beklentiler yer alıyor.",
-      "source": "Bigpara (Hürriyet)",
-      "url": "https://bigpara.hurriyet.com.tr/ekonomi-haberleri/"
+      "headline": "Benzin ve motorine indirim haberi",
+      "detail": "Metinlerde benzin ve motorin fiyatlarında indirime gidileceği yönünde haberler yer alırken, ÖTV'nin de yeniden belirlendiği belirtilmiştir.",
+      "source": "Birgün",
+      "url": "https://www.birgun.net/ekonomi"
     },
     "motorin": {
       "type": "indirim",
       "amount": null,
-      "headline": "Motorine indirim haberi",
-      "detail": "Sektör kaynaklarına göre motorin (mazot) için indirim beklentisi bulunuyor.",
-      "source": "Bigpara (Hürriyet)",
-      "url": "https://bigpara.hurriyet.com.tr/ekonomi-haberleri/"
+      "headline": "Motorin ve benzine indirim haberi",
+      "detail": "Metinlerde motorin ve benzin fiyatlarında indirime gidileceği yönünde haberler yer alırken, ÖTV'nin de yeniden belirlendiği belirtilmiştir.",
+      "source": "Birgün",
+      "url": "https://www.birgun.net/ekonomi"
     },
     "otogaz": {
       "type": "yok",
       "amount": null,
-      "headline": "Otogaz fiyatları için veri bulunmuyor",
-      "detail": "Paylaşılan haber metinlerinde otogaz (LPG) ile ilgili herhangi bir bilgi veya fiyat değişikliği yer almamaktadır.",
-      "source": "Habertürk",
-      "url": "https://www.haberturk.com/ekonomi"
+      "headline": "Otogaz için güncel haber yok",
+      "detail": "Paylaşılan metin parçasında otogaz (LPG) fiyatlarına dair herhangi bir zam veya indirim bilgisi bulunmamaktadır.",
+      "source": "Birgün",
+      "url": "https://www.birgun.net/ekonomi"
     }
   }
 }
