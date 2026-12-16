@@ -1,29 +1,29 @@
 {
-  "updatedAt": "2026-12-16T14:57:12.370Z",
+  "updatedAt": "2026-12-16T21:58:36.837Z",
   "expectations": {
     "benzin": {
       "type": "zam",
       "amount": null,
-      "headline": "Akaryakıtta Önce İndirim Ardından Zam Bekleniyor",
-      "detail": "Akaryakıt fiyatlarında sürücüleri önce indirim, ardından ÖTV güncellemesiyle zam dalgası bekliyor.",
-      "source": "NationalTurk",
-      "url": "https://www.nationalturk.com/ekonomi/"
+      "headline": "Benzinde ÖTV yeniden belirlendi",
+      "detail": "Metinde benzin için ÖTV oranlarının yeniden düzenlendiği belirtilmektedir.",
+      "source": "Birgün",
+      "url": "https://www.birgun.net/ekonomi"
     },
     "motorin": {
       "type": "zam",
       "amount": null,
-      "headline": "Akaryakıtta Önce İndirim Ardından Zam Bekleniyor",
-      "detail": "Akaryakıt fiyatlarında sürücüleri önce indirim, ardından ÖTV güncellemesiyle zam dalgası bekliyor.",
-      "source": "NationalTurk",
-      "url": "https://www.nationalturk.com/ekonomi/"
+      "headline": "Motorinde ÖTV yeniden belirlendi",
+      "detail": "Metinde motorin için ÖTV oranlarının yeniden düzenlendiği belirtilmektedir.",
+      "source": "Birgün",
+      "url": "https://www.birgun.net/ekonomi"
     },
     "otogaz": {
-      "type": "zam",
+      "type": "yok",
       "amount": null,
-      "headline": "Akaryakıtta Önce İndirim Ardından Zam Bekleniyor",
-      "detail": "Akaryakıt fiyatlarında sürücüleri önce indirim, ardından ÖTV güncellemesiyle zam dalgası bekliyor.",
-      "source": "NationalTurk",
-      "url": "https://www.nationalturk.com/ekonomi/"
+      "headline": "Otogaz fiyatlarında değişiklik yok",
+      "detail": "Paylaşılan metinde otogaz ile ilgili herhangi bir fiyat değişimi veya ÖTV düzenlemesi yer almamaktadır.",
+      "source": "Birgün",
+      "url": "https://www.birgun.net/ekonomi"
     }
   }
 }
