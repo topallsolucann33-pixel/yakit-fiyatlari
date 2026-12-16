@@ -1,27 +1,27 @@
 {
-  "updatedAt": "2026-12-16T09:29:19.922Z",
+  "updatedAt": "2026-12-16T14:57:12.370Z",
   "expectations": {
     "benzin": {
       "type": "zam",
       "amount": null,
-      "headline": "Benzine indirim ve ÖTV zammı geliyor",
-      "detail": "Akaryakıt fiyatlarında sürücüleri önce indirim, ardından Özel Tüketim Vergisi güncellemesiyle zam bekleniyor.",
+      "headline": "Akaryakıtta Önce İndirim Ardından Zam Bekleniyor",
+      "detail": "Akaryakıt fiyatlarında sürücüleri önce indirim, ardından ÖTV güncellemesiyle zam dalgası bekliyor.",
       "source": "NationalTurk",
       "url": "https://www.nationalturk.com/ekonomi/"
     },
     "motorin": {
-      "type": "indirim",
+      "type": "zam",
       "amount": null,
-      "headline": "Motorine indirim bekleniyor",
-      "detail": "Sektör kaynaklarından elde edilen bilgilere göre motorin (mazot) için indirim beklentisi bulunuyor.",
-      "source": "Bigpara (Hürriyet)",
-      "url": "https://bigpara.hurriyet.com.tr/ekonomi-haberleri/"
+      "headline": "Akaryakıtta Önce İndirim Ardından Zam Bekleniyor",
+      "detail": "Akaryakıt fiyatlarında sürücüleri önce indirim, ardından ÖTV güncellemesiyle zam dalgası bekliyor.",
+      "source": "NationalTurk",
+      "url": "https://www.nationalturk.com/ekonomi/"
     },
     "otogaz": {
       "type": "zam",
       "amount": null,
-      "headline": "Otogaza indirim ve ÖTV zammı geliyor",
-      "detail": "Akaryakıt fiyatlarında sürücüleri önce indirim, ardından Özel Tüketim Vergisi güncellemesiyle zam bekleniyor.",
+      "headline": "Akaryakıtta Önce İndirim Ardından Zam Bekleniyor",
+      "detail": "Akaryakıt fiyatlarında sürücüleri önce indirim, ardından ÖTV güncellemesiyle zam dalgası bekliyor.",
       "source": "NationalTurk",
       "url": "https://www.nationalturk.com/ekonomi/"
     }
