@@ -1,27 +1,27 @@
 {
-  "updatedAt": "2026-12-17T01:46:03.011Z",
+  "updatedAt": "2026-12-17T10:39:05.519Z",
   "expectations": {
     "benzin": {
       "type": "zam",
       "amount": null,
-      "headline": "Benzin ve motorinde ÖTV yeniden belirlendi",
-      "detail": "Haber metinlerinde benzin ve motorin gruplarında ÖTV oranlarının yeniden düzenlendiği belirtilmektedir.",
-      "source": "Birgün",
-      "url": "https://www.birgun.net/ekonomi"
+      "headline": "Benzine İndirim ve ÖTV Zammı Bekleniyor",
+      "detail": "Akaryakıt fiyatlarında sürücüleri önce indirim, ardından Özel Tüketim Vergisi (ÖTV) güncellemesiyle zam bekleniyor.",
+      "source": "NationalTurk",
+      "url": "https://www.nationalturk.com/ekonomi/"
     },
     "motorin": {
       "type": "zam",
       "amount": null,
-      "headline": "Benzin ve motorinde ÖTV yeniden belirlendi",
-      "detail": "Haber metinlerinde motorin ve benzin gruplarında ÖTV oranlarının yeniden düzenlendiği belirtilmektedir.",
-      "source": "Birgün",
-      "url": "https://www.birgun.net/ekonomi"
+      "headline": "Motorine İndirim ve ÖTV Zammı Bekleniyor",
+      "detail": "Akaryakıt fiyatlarında sürücüleri önce indirim, ardından Özel Tüketim Vergisi (ÖTV) güncellemesiyle zam bekleniyor.",
+      "source": "NationalTurk",
+      "url": "https://www.nationalturk.com/ekonomi/"
     },
     "otogaz": {
       "type": "zam",
       "amount": null,
-      "headline": "Akaryakıtta ÖTV Güncellemesi Bekleniyor",
-      "detail": "Sürücüleri önce indirim, ardından Özel Tüketim Vergisi (ÖTV) güncellemesiyle zam beklentisi bekliyor.",
+      "headline": "Otogaza İndirim ve ÖTV Zammı Bekleniyor",
+      "detail": "Akaryakıt fiyatlarında sürücüleri önce indirim, ardından Özel Tüketim Vergisi (ÖTV) güncellemesiyle zam bekleniyor.",
       "source": "NationalTurk",
       "url": "https://www.nationalturk.com/ekonomi/"
     }
