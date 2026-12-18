@@ -1,27 +1,27 @@
 {
-  "updatedAt": "2026-12-17T18:45:56.996Z",
+  "updatedAt": "2026-12-18T00:28:27.360Z",
   "expectations": {
     "benzin": {
       "type": "zam",
       "amount": null,
-      "headline": "Benzin ve motorinde ÖTV yeniden belirlendi",
-      "detail": "İktidar ÖTV'yi yeniden artırarak akaryakıttaki olası indirimleri vergiye yansıttı.",
-      "source": "Birgün",
-      "url": "https://www.birgun.net/ekonomi"
+      "headline": "Akaryakıta ÖTV Zammı Resmi Gazete'de Yayımlandı",
+      "detail": "Resmi Gazete'de yayımlanan karar ile akaryakıta ÖTV zammı geldi; benzinde fiyat değişiklikleri ve indirim/zam durumları takip ediliyor.",
+      "source": "Bigpara (Hürriyet)",
+      "url": "https://bigpara.hurriyet.com.tr/ekonomi-haberleri/"
     },
     "motorin": {
       "type": "zam",
       "amount": null,
-      "headline": "Benzin ve motorinde ÖTV yeniden belirlendi",
-      "detail": "İktidar ÖTV'yi yeniden artırarak akaryakıttaki olası indirimleri vergiye yansıttı.",
-      "source": "Birgün",
-      "url": "https://www.birgun.net/ekonomi"
+      "headline": "Motorine ÖTV Zammı Resmi Gazete'de Yayımlandı",
+      "detail": "Resmi Gazete'de yayımlanan düzenleme ile motorin (mazot) fiyatlarına ÖTV zammı yansıdı, güncel fiyatlar araştırılıyor.",
+      "source": "Bigpara (Hürriyet)",
+      "url": "https://bigpara.hurriyet.com.tr/ekonomi-haberleri/"
     },
     "otogaz": {
       "type": "yok",
       "amount": null,
-      "headline": "Otogaz için değişiklik yok",
-      "detail": "Metinde otogaz fiyatlarına ilişkin güncel bir ÖTV veya fiyat değişim haberi yer almamaktadır.",
+      "headline": "Otogaz fiyatlarında güncel değişiklik yok",
+      "detail": "Metinde otogaz (LPG) fiyatlarına yönelik herhangi bir zam veya indirim haberi yer almamaktadır.",
       "source": "Birgün",
       "url": "https://www.birgun.net/ekonomi"
     }
