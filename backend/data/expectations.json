@@ -1,29 +1,29 @@
 {
-  "updatedAt": "2026-12-19T09:42:18.486Z",
+  "updatedAt": "2026-12-19T17:59:00.369Z",
   "expectations": {
     "benzin": {
       "type": "zam",
       "amount": null,
-      "headline": "Akaryakıta ÖTV zammı Resmi Gazete'de yayımlandı",
-      "detail": "Resmi Gazete'de yayımlanan kararla akaryakıta ÖTV zammı geldi, güncel benzin fiyatları merak ediliyor.",
-      "source": "Bigpara (Hürriyet)",
-      "url": "https://bigpara.hurriyet.com.tr/ekonomi-haberleri/"
+      "headline": "Benzine indirim ve ÖTV zammı bekleniyor",
+      "detail": "Sürücüleri önce akaryakıt fiyatlarında bir indirim, ardından ÖTV güncellemesiyle birlikte zam bekliyor.",
+      "source": "NationalTurk",
+      "url": "https://www.nationalturk.com/ekonomi/"
     },
     "motorin": {
       "type": "zam",
       "amount": null,
-      "headline": "Motorin fiyatlarına yeni zam bekleniyor",
-      "detail": "Haber kaynaklarına göre akaryakıta gelecek yeni zamla birlikte motorinin litresinin 90 lirayı aşacağı öngörülmektedir.",
+      "headline": "Motorine yeni zam haberi",
+      "detail": "Haberlere göre akaryakıta yapılacak yeni zamla birlikte motorinin litresinin 90 lirayı aşacağı belirtiliyor.",
       "source": "Birgün",
       "url": "https://www.birgun.net/ekonomi"
     },
     "otogaz": {
-      "type": "zam",
+      "type": "yok",
       "amount": null,
-      "headline": "Akaryakıtta ÖTV güncellemesiyle zam bekleniyor",
-      "detail": "Sürücüleri önce indirim, ardından Özel Tüketim Vergisi (ÖTV) güncellemesiyle birlikte zam bekliyor.",
-      "source": "NationalTurk",
-      "url": "https://www.nationalturk.com/ekonomi/"
+      "headline": "Otogaz fiyatları için güncel zam haberi bulunmuyor",
+      "detail": "Metin içerisinde otogaz (LPG) fiyatlarına dair herhangi bir fiyat değişimi veya beklenti yer almamaktadır.",
+      "source": "Birgün",
+      "url": "https://www.birgun.net/ekonomi"
     }
   }
 }
