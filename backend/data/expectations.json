@@ -1,27 +1,27 @@
 {
-  "updatedAt": "2026-12-18T18:31:36.423Z",
+  "updatedAt": "2026-12-19T00:24:03.877Z",
   "expectations": {
     "benzin": {
       "type": "zam",
       "amount": null,
-      "headline": "Akaryakıtta ÖTV güncellemesiyle zam bekleniyor",
-      "detail": "Sürücüleri önce indirim, ardından Özel Tüketim Vergisi (ÖTV) güncellemesiyle birlikte zam bekliyor.",
-      "source": "NationalTurk",
-      "url": "https://www.nationalturk.com/ekonomi/"
+      "headline": "Akaryakıta ÖTV zammı Resmi Gazete'de yayımlandı",
+      "detail": "Resmi Gazete'de yayımlanan karar ile akaryakıta ÖTV zammı yapıldı, ancak benzine dair net bir miktar metinde yer almamaktadır.",
+      "source": "Bigpara (Hürriyet)",
+      "url": "https://bigpara.hurriyet.com.tr/ekonomi-haberleri/"
     },
     "motorin": {
       "type": "zam",
       "amount": null,
-      "headline": "Akaryakıtta ÖTV güncellemesiyle zam bekleniyor",
-      "detail": "Sürücüleri önce indirim, ardından Özel Tüketim Vergisi (ÖTV) güncellemesiyle birlikte zam bekliyor.",
-      "source": "NationalTurk",
-      "url": "https://www.nationalturk.com/ekonomi/"
+      "headline": "Akaryakıta ÖTV zammı Resmi Gazete'de yayımlandı",
+      "detail": "Resmi Gazete'de yayımlanan karar ile akaryakıta ÖTV zammı yapıldı, ancak motorine dair net bir miktar metinde yer almamaktadır.",
+      "source": "Bigpara (Hürriyet)",
+      "url": "https://bigpara.hurriyet.com.tr/ekonomi-haberleri/"
     },
     "otogaz": {
-      "type": "yok",
+      "type": "zam",
       "amount": null,
-      "headline": "Otogaz fiyatları için güncel değişiklik yok",
-      "detail": "Metinde otogaz fiyatlarına yönelik herhangi bir zam veya indirim bilgisi yer almıyor.",
+      "headline": "Otogaz fiyatlarında hareketlilik: İndirim ve ÖTV zammı",
+      "detail": "Otogaz dahil tüm akaryakıt gruplarında kısa süre içinde sırasıyla indirim ve ÖTV kaynaklı zam beklentisi bulunuyor.",
       "source": "NationalTurk",
       "url": "https://www.nationalturk.com/ekonomi/"
     }
