@@ -1,27 +1,27 @@
 {
-  "updatedAt": "2026-12-19T23:50:46.511Z",
+  "updatedAt": "2026-12-20T09:47:29.395Z",
   "expectations": {
     "benzin": {
       "type": "zam",
       "amount": null,
-      "headline": "Benzine indirim ve ÖTV zammı geliyor",
-      "detail": "Akaryakıt fiyatlarında sürücüleri önce indirim, ardından ÖTV güncellemesiyle zam bekliyor.",
+      "headline": "Benzin fiyatlarında indirim ve ÖTV zammı beklentisi",
+      "detail": "Sürücüleri önce indirim, ardından Özel Tüketim Vergisi güncellemesiyle zam bekliyor.",
       "source": "NationalTurk",
       "url": "https://www.nationalturk.com/ekonomi/"
     },
     "motorin": {
       "type": "zam",
       "amount": null,
-      "headline": "Motorine yeni zam haberi",
-      "detail": "Akaryakıta yeni zam yapılacağı ve motorinin litresinin 90 lirayı aşacağı belirtilmektedir.",
+      "headline": "Motorine zam geliyor, litre fiyatı 90 lirayı aşacak",
+      "detail": "Haber akışında motorin fiyatlarına yeni bir zam yapılacağı ve litresinin 90 TL'yi aşacağı belirtilmektedir.",
       "source": "Birgün",
       "url": "https://www.birgun.net/ekonomi"
     },
     "otogaz": {
       "type": "zam",
       "amount": null,
-      "headline": "Otogaza indirim ve ÖTV zammı geliyor",
-      "detail": "Akaryakıt fiyatlarında sürücüleri önce indirim, ardından ÖTV güncellemesiyle zam bekliyor.",
+      "headline": "Otogaz fiyatlarında indirim ve ÖTV zammı beklentisi",
+      "detail": "Sürücüleri önce indirim, ardından Özel Tüketim Vergisi güncellemesiyle zam bekliyor.",
       "source": "NationalTurk",
       "url": "https://www.nationalturk.com/ekonomi/"
     }
