@@ -1,11 +1,11 @@
 {
-  "updatedAt": "2026-12-20T18:04:21.524Z",
+  "updatedAt": "2026-12-21T00:22:08.146Z",
   "expectations": {
     "benzin": {
       "type": "zam",
       "amount": null,
-      "headline": "Benzin fiyatlarında önce indirim sonra zam beklentisi",
-      "detail": "Sürücüleri akaryakıt fiyatlarında önce indirim, ardından Özel Tüketim Vergisi (ÖTV) güncellemesiyle birlikte zam bekliyor.",
+      "headline": "Benzinde ÖTV Güncellemesi Bekleniyor",
+      "detail": "Akaryakıt fiyatlarında sürücüleri önce indirim, ardından Özel Tüketim Vergisi güncellemesiyle zam bekliyor.",
       "source": "NationalTurk",
       "url": "https://www.nationalturk.com/ekonomi/"
     },
@@ -20,8 +20,8 @@
     "otogaz": {
       "type": "yok",
       "amount": null,
-      "headline": "Otogaz fiyatları için değişiklik bulunmuyor",
-      "detail": "Metin içerisinde otogaz (LPG) ile ilgili herhangi bir fiyat hareketi veya beklentiye yer verilmemiştir.",
+      "headline": "Otogaz fiyatları için değişiklik yok",
+      "detail": "Metin içerisinde otogaz (LPG) fiyatlarına dair güncel bir zam veya indirim haberi yer almıyor.",
       "source": "Birgün",
       "url": "https://www.birgun.net/ekonomi"
     }
