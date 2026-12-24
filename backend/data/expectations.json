@@ -1,27 +1,27 @@
 {
-  "updatedAt": "2026-12-24T11:00:10.508Z",
+  "updatedAt": "2026-12-24T19:43:31.794Z",
   "expectations": {
     "benzin": {
-      "type": "zam",
+      "type": "yok",
       "amount": null,
-      "headline": "Benzine Zam Geldi",
-      "detail": "Haber akışında benzine zam geldiği bilgisi yer alırken, detaylar veya net tutar paylaşılmadı.",
-      "source": "Habertürk",
-      "url": "https://www.haberturk.com/ekonomi"
+      "headline": "Akaryakıt fiyatlarında zam haberi",
+      "detail": "Metinde benzin fiyatlarıyla ilgili detaylı bir zam miktarı belirtilmemiştir.",
+      "source": "Birgün",
+      "url": "https://www.birgun.net/ekonomi"
     },
     "motorin": {
       "type": "yok",
       "amount": null,
-      "headline": "Akaryakıt fiyatlarında genel zam haberi",
-      "detail": "Haber sitesinde akaryakıt fiyatlarına genel bir zam yapıldığı belirtilmiş ancak motorin için özel bir miktar veya detay verilmemiştir.",
+      "headline": "Akaryakıt fiyatlarında zam haberi",
+      "detail": "Metinde motorin fiyatlarıyla ilgili detaylı bir zam miktarı belirtilmemiştir.",
       "source": "Birgün",
       "url": "https://www.birgun.net/ekonomi"
     },
     "otogaz": {
       "type": "yok",
       "amount": null,
-      "headline": "Akaryakıt fiyatlarında genel zam haberi",
-      "detail": "Haber sitesinde akaryakıt fiyatlarına genel bir zam yapıldığı belirtilmiş ancak otogaz için özel bir miktar veya detay verilmemiştir.",
+      "headline": "Akaryakıt fiyatlarında zam haberi",
+      "detail": "Metinde otogaz fiyatlarıyla ilgili detaylı bir zam miktarı belirtilmemiştir.",
       "source": "Birgün",
       "url": "https://www.birgun.net/ekonomi"
     }
