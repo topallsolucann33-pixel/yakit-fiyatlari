@@ -1,29 +1,29 @@
 {
-  "updatedAt": "2026-12-24T01:23:23.792Z",
+  "updatedAt": "2026-12-24T11:00:10.508Z",
   "expectations": {
     "benzin": {
       "type": "zam",
       "amount": null,
-      "headline": "Benzine zam geliyor: Tabela yine değişecek",
-      "detail": "Sektör kaynaklarından edinilen bilgilere göre benzin fiyatlarına zam yapılması bekleniyor ve tabelalar yeniden değişecek.",
+      "headline": "Benzine Zam Geldi",
+      "detail": "Haber akışında benzine zam geldiği bilgisi yer alırken, detaylar veya net tutar paylaşılmadı.",
+      "source": "Habertürk",
+      "url": "https://www.haberturk.com/ekonomi"
+    },
+    "motorin": {
+      "type": "yok",
+      "amount": null,
+      "headline": "Akaryakıt fiyatlarında genel zam haberi",
+      "detail": "Haber sitesinde akaryakıt fiyatlarına genel bir zam yapıldığı belirtilmiş ancak motorin için özel bir miktar veya detay verilmemiştir.",
       "source": "Birgün",
       "url": "https://www.birgun.net/ekonomi"
     },
-    "motorin": {
-      "type": "zam",
-      "amount": null,
-      "headline": "Motorinde indirim ve ÖTV zammı beklentisi",
-      "detail": "Akaryakıt fiyatlarında önce indirim, ardından ÖTV düzenlemesine bağlı olarak zam yapılacağı öngörülüyor.",
-      "source": "NationalTurk",
-      "url": "https://www.nationalturk.com/ekonomi/"
-    },
     "otogaz": {
-      "type": "zam",
+      "type": "yok",
       "amount": null,
-      "headline": "Otogaz fiyatlarında hareketlilik bekleniyor",
-      "detail": "Genel akaryakıt fiyatlamaları kapsamında otogaz için de önce indirim, ardından ÖTV zammı geleceği ifade ediliyor.",
-      "source": "NationalTurk",
-      "url": "https://www.nationalturk.com/ekonomi/"
+      "headline": "Akaryakıt fiyatlarında genel zam haberi",
+      "detail": "Haber sitesinde akaryakıt fiyatlarına genel bir zam yapıldığı belirtilmiş ancak otogaz için özel bir miktar veya detay verilmemiştir.",
+      "source": "Birgün",
+      "url": "https://www.birgun.net/ekonomi"
     }
   }
 }
