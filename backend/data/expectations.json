@@ -1,27 +1,27 @@
 {
-  "updatedAt": "2026-12-25T01:16:06.050Z",
+  "updatedAt": "2026-12-25T11:11:14.716Z",
   "expectations": {
     "benzin": {
       "type": "zam",
       "amount": null,
-      "headline": "Benzine Zam Geldi",
-      "detail": "Habertürk kaynaklı akaryakıt haberlerinde benzin fiyatlarına zam yapıldığı belirtilmiştir.",
-      "source": "Habertürk",
-      "url": "https://www.haberturk.com/ekonomi"
+      "headline": "Akaryakıtta ÖTV güncellemesiyle zam bekleniyor",
+      "detail": "Sürücüleri önce indirim, ardından Özel Tüketim Vergisi (ÖTV) güncellemesiyle birlikte zam bekliyor.",
+      "source": "NationalTurk",
+      "url": "https://www.nationalturk.com/ekonomi/"
     },
     "motorin": {
       "type": "zam",
       "amount": null,
-      "headline": "Akaryakıtta ÖTV Güncellemesi Bekleniyor",
-      "detail": "Sürücüleri önce indirim, ardından Özel Tüketim Vergisi (ÖTV) güncellemesiyle zam bekliyor.",
+      "headline": "Akaryakıtta ÖTV güncellemesiyle zam bekleniyor",
+      "detail": "Sürücüleri önce indirim, ardından Özel Tüketim Vergisi (ÖTV) güncellemesiyle birlikte zam bekliyor.",
       "source": "NationalTurk",
       "url": "https://www.nationalturk.com/ekonomi/"
     },
     "otogaz": {
       "type": "zam",
       "amount": null,
-      "headline": "Akaryakıtta ÖTV Güncellemesi Bekleniyor",
-      "detail": "Sürücüleri önce indirim, ardından Özel Tüketim Vergisi (ÖTV) güncellemesiyle zam bekliyor.",
+      "headline": "Akaryakıtta ÖTV güncellemesiyle zam bekleniyor",
+      "detail": "Sürücüleri önce indirim, ardından Özel Tüketim Vergisi (ÖTV) güncellemesiyle birlikte zam bekliyor.",
       "source": "NationalTurk",
       "url": "https://www.nationalturk.com/ekonomi/"
     }
