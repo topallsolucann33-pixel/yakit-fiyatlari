@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-27T10:46:05.752Z",
+  "updatedAt": "2026-12-27T18:39:01.636Z",
   "expectations": {
     "benzin": {
       "type": "zam",
@@ -20,10 +20,10 @@
     "otogaz": {
       "type": "yok",
       "amount": null,
-      "headline": "Otogaz fiyatları için güncel bir değişiklik yok",
-      "detail": "Paylaşılan metinlerde otogaz fiyatlarına dair herhangi bir zam veya indirim bilgisi bulunmamaktadır.",
-      "source": "Bigpara (Hürriyet)",
-      "url": "https://bigpara.hurriyet.com.tr/ekonomi-haberleri/"
+      "headline": "Otogaz Fiyatlarında Değişiklik Yok",
+      "detail": "Metinde otogaz ile ilgili herhangi bir zam veya indirim bilgisi yer almamaktadır.",
+      "source": "NationalTurk",
+      "url": "https://www.nationalturk.com/ekonomi/"
     }
   }
 }
