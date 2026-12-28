@@ -1,29 +1,29 @@
 {
-  "updatedAt": "2026-12-28T12:35:41.961Z",
+  "updatedAt": "2026-12-28T23:34:59.749Z",
   "expectations": {
     "benzin": {
-      "type": "yok",
+      "type": "zam",
       "amount": null,
-      "headline": "Benzin fiyatlarında güncel bir değişiklik yok",
-      "detail": "Paylaşılan metinlerde benzin fiyatları için duyurulmuş yeni bir zam veya indirim bilgisi bulunmuyor.",
-      "source": "Bigpara (Hürriyet)",
-      "url": "https://bigpara.hurriyet.com.tr/ekonomi-haberleri/"
+      "headline": "Akaryakıtta ÖTV Güncellemesi Bekleniyor",
+      "detail": "Sürücüleri önce indirim, ardından ÖTV güncellemesiyle zam beklentisi bekliyor.",
+      "source": "NationalTurk",
+      "url": "https://www.nationalturk.com/ekonomi/"
     },
     "motorin": {
-      "type": "yok",
+      "type": "zam",
       "amount": null,
-      "headline": "Motorin fiyatlarında güncel bir değişiklik yok",
-      "detail": "Paylaşılan metinlerde motorin fiyatları için duyurulmuş yeni bir zam veya indirim bilgisi bulunmuyor.",
-      "source": "Bigpara (Hürriyet)",
-      "url": "https://bigpara.hurriyet.com.tr/ekonomi-haberleri/"
+      "headline": "Akaryakıtta ÖTV Güncellemesi Bekleniyor",
+      "detail": "Sürücüleri önce indirim, ardından ÖTV güncellemesiyle zam beklentisi bekliyor.",
+      "source": "NationalTurk",
+      "url": "https://www.nationalturk.com/ekonomi/"
     },
     "otogaz": {
-      "type": "yok",
+      "type": "zam",
       "amount": null,
-      "headline": "Otogaz fiyatları için veri bulunmuyor",
-      "detail": "Paylaşılan metinlerde otogaz (LPG) ile ilgili herhangi bir fiyat haberi veya beklenti yer almıyor.",
-      "source": "Bigpara (Hürriyet)",
-      "url": "https://bigpara.hurriyet.com.tr/ekonomi-haberleri/"
+      "headline": "Akaryakıtta ÖTV Güncellemesi Bekleniyor",
+      "detail": "Sürücüleri önce indirim, ardından ÖTV güncellemesiyle zam beklentisi bekliyor.",
+      "source": "NationalTurk",
+      "url": "https://www.nationalturk.com/ekonomi/"
     }
   }
 }
