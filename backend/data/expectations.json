@@ -1,11 +1,11 @@
 {
-  "updatedAt": "2026-12-30T11:23:22.908Z",
+  "updatedAt": "2026-12-30T20:30:03.309Z",
   "expectations": {
     "benzin": {
       "type": "zam",
       "amount": null,
-      "headline": "Akaryakıtta ÖTV Güncellemesi Bekleniyor",
-      "detail": "Sürücüleri önce indirim, ardından Özel Tüketim Vergisi güncellemesi kapsamında zam bekliyor.",
+      "headline": "Akaryakıtta Önce İndirim Ardından Zam Bekleniyor",
+      "detail": "Sürücüleri önce indirim, ardından Özel Tüketim Vergisi güncellemesiyle zam bekliyor.",
       "source": "NationalTurk",
       "url": "https://www.nationalturk.com/ekonomi/"
     },
@@ -13,15 +13,15 @@
       "type": "indirim",
       "amount": null,
       "headline": "Motorine büyük indirim yolda",
-      "detail": "Sektörden edinilen bilgilere göre motorin fiyatlarında büyük bir indirim bekleniyor ve indirim için saat verildi.",
+      "detail": "Haber akışında motorin için büyük bir indirimin geleceği belirtilirken, net miktar paylaşılmamıştır.",
       "source": "Birgün",
       "url": "https://www.birgun.net/ekonomi"
     },
     "otogaz": {
       "type": "zam",
       "amount": null,
-      "headline": "Akaryakıtta ÖTV Güncellemesi Bekleniyor",
-      "detail": "Sürücüleri önce indirim, ardından Özel Tüketim Vergisi güncellemesi kapsamında zam bekliyor.",
+      "headline": "Akaryakıtta Önce İndirim Ardından Zam Bekleniyor",
+      "detail": "Sürücüleri önce indirim, ardından Özel Tüketim Vergisi güncellemesiyle zam bekliyor.",
       "source": "NationalTurk",
       "url": "https://www.nationalturk.com/ekonomi/"
     }
