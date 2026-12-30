@@ -1,29 +1,29 @@
 {
-  "updatedAt": "2026-12-30T01:50:52.902Z",
+  "updatedAt": "2026-12-30T11:23:22.908Z",
   "expectations": {
     "benzin": {
-      "type": "yok",
+      "type": "zam",
       "amount": null,
-      "headline": "Benzin fiyatları için güncel zam veya indirim yok",
-      "detail": "Metinlerde benzin fiyatlarına yönelik net bir zam veya indirim bilgisi bulunmamakta, sadece ocak ayı ÖTV beklentileri sorgulanmaktadır.",
-      "source": "Bigpara (Hürriyet)",
-      "url": "https://bigpara.hurriyet.com.tr/ekonomi-haberleri/"
+      "headline": "Akaryakıtta ÖTV Güncellemesi Bekleniyor",
+      "detail": "Sürücüleri önce indirim, ardından Özel Tüketim Vergisi güncellemesi kapsamında zam bekliyor.",
+      "source": "NationalTurk",
+      "url": "https://www.nationalturk.com/ekonomi/"
     },
     "motorin": {
-      "type": "yok",
+      "type": "indirim",
       "amount": null,
-      "headline": "Motorin fiyatları için güncel zam veya indirim yok",
-      "detail": "Paylaşılan haber metinlerinde motorin (mazot) fiyatları için kesinleşmiş bir fiyat değişimi yer almamaktadır.",
-      "source": "Bigpara (Hürriyet)",
-      "url": "https://bigpara.hurriyet.com.tr/ekonomi-haberleri/"
+      "headline": "Motorine büyük indirim yolda",
+      "detail": "Sektörden edinilen bilgilere göre motorin fiyatlarında büyük bir indirim bekleniyor ve indirim için saat verildi.",
+      "source": "Birgün",
+      "url": "https://www.birgun.net/ekonomi"
     },
     "otogaz": {
-      "type": "yok",
+      "type": "zam",
       "amount": null,
-      "headline": "Otogaz fiyatları için herhangi bir veri bulunmuyor",
-      "detail": "Metin içeriklerinde otogaz (LPG) ile ilgili herhangi bir fiyat değişikliği veya beklenti haberi yer almamaktadır.",
-      "source": "Bigpara (Hürriyet)",
-      "url": "https://bigpara.hurriyet.com.tr/ekonomi-haberleri/"
+      "headline": "Akaryakıtta ÖTV Güncellemesi Bekleniyor",
+      "detail": "Sürücüleri önce indirim, ardından Özel Tüketim Vergisi güncellemesi kapsamında zam bekliyor.",
+      "source": "NationalTurk",
+      "url": "https://www.nationalturk.com/ekonomi/"
     }
   }
 }
