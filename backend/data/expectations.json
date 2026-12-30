@@ -1,27 +1,27 @@
 {
-  "updatedAt": "2026-12-29T21:00:16.036Z",
+  "updatedAt": "2026-12-30T01:50:52.902Z",
   "expectations": {
     "benzin": {
-      "type": "zam",
+      "type": "yok",
       "amount": null,
-      "headline": "Benzine ÖTV güncellemesiyle zam bekleniyor",
-      "detail": "Sürücüleri önce indirim, ardından Özel Tüketim Vergisi güncellemesiyle zam bekliyor.",
-      "source": "NationalTurk",
-      "url": "https://www.nationalturk.com/ekonomi/"
+      "headline": "Benzin fiyatları için güncel zam veya indirim yok",
+      "detail": "Metinlerde benzin fiyatlarına yönelik net bir zam veya indirim bilgisi bulunmamakta, sadece ocak ayı ÖTV beklentileri sorgulanmaktadır.",
+      "source": "Bigpara (Hürriyet)",
+      "url": "https://bigpara.hurriyet.com.tr/ekonomi-haberleri/"
     },
     "motorin": {
-      "type": "zam",
+      "type": "yok",
       "amount": null,
-      "headline": "Motorine ÖTV güncellemesiyle zam bekleniyor",
-      "detail": "Sürücüleri önce indirim, ardından Özel Tüketim Vergisi güncellemesiyle zam bekliyor.",
-      "source": "NationalTurk",
-      "url": "https://www.nationalturk.com/ekonomi/"
+      "headline": "Motorin fiyatları için güncel zam veya indirim yok",
+      "detail": "Paylaşılan haber metinlerinde motorin (mazot) fiyatları için kesinleşmiş bir fiyat değişimi yer almamaktadır.",
+      "source": "Bigpara (Hürriyet)",
+      "url": "https://bigpara.hurriyet.com.tr/ekonomi-haberleri/"
     },
     "otogaz": {
       "type": "yok",
       "amount": null,
-      "headline": "Otogaz fiyatları için herhangi bir veri yok",
-      "detail": "Paylaşılan metin parçalarında otogaz (LPG) ile ilgili herhangi bir değerlendirme veya fiyat haberi geçmemektedir.",
+      "headline": "Otogaz fiyatları için herhangi bir veri bulunmuyor",
+      "detail": "Metin içeriklerinde otogaz (LPG) ile ilgili herhangi bir fiyat değişikliği veya beklenti haberi yer almamaktadır.",
       "source": "Bigpara (Hürriyet)",
       "url": "https://bigpara.hurriyet.com.tr/ekonomi-haberleri/"
     }
