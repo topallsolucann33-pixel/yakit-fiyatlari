@@ -1,10 +1,10 @@
 {
-  "updatedAt": "2026-12-30T20:30:03.309Z",
+  "updatedAt": "2026-12-31T01:40:50.680Z",
   "expectations": {
     "benzin": {
       "type": "zam",
       "amount": null,
-      "headline": "Akaryakıtta Önce İndirim Ardından Zam Bekleniyor",
+      "headline": "Akaryakıtta ÖTV Güncellemesi Bekleniyor",
       "detail": "Sürücüleri önce indirim, ardından Özel Tüketim Vergisi güncellemesiyle zam bekliyor.",
       "source": "NationalTurk",
       "url": "https://www.nationalturk.com/ekonomi/"
@@ -13,17 +13,17 @@
       "type": "indirim",
       "amount": null,
       "headline": "Motorine büyük indirim yolda",
-      "detail": "Haber akışında motorin için büyük bir indirimin geleceği belirtilirken, net miktar paylaşılmamıştır.",
+      "detail": "Haber kaynaklarına göre motorin fiyatlarında büyük bir indirim yapılması bekleniyor ve saat verildi.",
       "source": "Birgün",
       "url": "https://www.birgun.net/ekonomi"
     },
     "otogaz": {
-      "type": "zam",
+      "type": "yok",
       "amount": null,
-      "headline": "Akaryakıtta Önce İndirim Ardından Zam Bekleniyor",
-      "detail": "Sürücüleri önce indirim, ardından Özel Tüketim Vergisi güncellemesiyle zam bekliyor.",
-      "source": "NationalTurk",
-      "url": "https://www.nationalturk.com/ekonomi/"
+      "headline": "Otogaz fiyatları sabit kaldı",
+      "detail": "Paylaşılan metinde otogaz (LPG) için herhangi bir fiyat değişikliği veya beklenti bulunmuyor.",
+      "source": "Birgün",
+      "url": "https://www.birgun.net/ekonomi"
     }
   }
 }
