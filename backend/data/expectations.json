@@ -1,27 +1,27 @@
 {
-  "updatedAt": "2027-01-01T01:53:00.595Z",
+  "updatedAt": "2027-01-01T11:55:40.390Z",
   "expectations": {
     "benzin": {
-      "type": "yok",
+      "type": "zam",
       "amount": null,
-      "headline": "Akaryakıtta ÖTV artışı uygulanmayacak",
-      "detail": "2027 yılının ilk zammına fren yapılarak benzin grubunda ÖTV artışı uygulanmayacağı belirtildi.",
+      "headline": "Yeni yılın ilk gününde benzine zam yapıldı",
+      "detail": "Yeni yılın ilk gününde akaryakıt fiyatlarında değişime gidilerek benzin fiyatlarına zam yapıldığı duyuruldu.",
       "source": "Birgün",
       "url": "https://www.birgun.net/ekonomi"
     },
     "motorin": {
-      "type": "yok",
+      "type": "indirim",
       "amount": null,
-      "headline": "Akaryakıtta ÖTV artışı uygulanmayacak",
-      "detail": "2027 yılının ilk zammına fren yapılarak motorin grubunda ÖTV artışı uygulanmayacağı belirtildi.",
+      "headline": "Yeni yılın ilk gününde motorine indirim",
+      "detail": "Yeni yılın ilk gününde akaryakıt fiyatlarında yapılan düzenleme kapsamında motorin fiyatlarında indirim gerçekleşti.",
       "source": "Birgün",
       "url": "https://www.birgun.net/ekonomi"
     },
     "otogaz": {
       "type": "yok",
       "amount": null,
-      "headline": "Akaryakıtta ÖTV artışı uygulanmayacak",
-      "detail": "2027 yılının ilk zammına fren yapılarak otogaz grubunda ÖTV artışı uygulanmayacağı belirtildi.",
+      "headline": "Otogaz fiyatlarında değişiklik bulunmuyor",
+      "detail": "Metin içerisinde otogaz (LPG) fiyatlarına yönelik herhangi bir zam veya indirim bilgisi yer almamaktadır.",
       "source": "Birgün",
       "url": "https://www.birgun.net/ekonomi"
     }
