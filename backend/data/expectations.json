@@ -1,11 +1,11 @@
 {
-  "updatedAt": "2027-01-01T11:55:40.390Z",
+  "updatedAt": "2027-01-01T21:05:25.483Z",
   "expectations": {
     "benzin": {
       "type": "zam",
       "amount": null,
-      "headline": "Yeni yılın ilk gününde benzine zam yapıldı",
-      "detail": "Yeni yılın ilk gününde akaryakıt fiyatlarında değişime gidilerek benzin fiyatlarına zam yapıldığı duyuruldu.",
+      "headline": "Yeni yılın ilk gününde benzine zam",
+      "detail": "Yeni yılın ilk gününde akaryakıt fiyatlarında güncellemeye gidilerek benzin fiyatına zam yapıldığı bildirildi.",
       "source": "Birgün",
       "url": "https://www.birgun.net/ekonomi"
     },
@@ -13,15 +13,15 @@
       "type": "indirim",
       "amount": null,
       "headline": "Yeni yılın ilk gününde motorine indirim",
-      "detail": "Yeni yılın ilk gününde akaryakıt fiyatlarında yapılan düzenleme kapsamında motorin fiyatlarında indirim gerçekleşti.",
+      "detail": "Yeni yılın ilk gününde akaryakıt fiyatlarında yapılan düzenlemeler kapsamında motorin fiyatında indirim gerçekleşti.",
       "source": "Birgün",
       "url": "https://www.birgun.net/ekonomi"
     },
     "otogaz": {
       "type": "yok",
       "amount": null,
-      "headline": "Otogaz fiyatlarında değişiklik bulunmuyor",
-      "detail": "Metin içerisinde otogaz (LPG) fiyatlarına yönelik herhangi bir zam veya indirim bilgisi yer almamaktadır.",
+      "headline": "Otogaz fiyatlarında değişiklik yok",
+      "detail": "Paylaşılan haber metinlerinde otogaz (LPG) fiyatlarına yönelik herhangi bir zam veya indirim bilgisi yer almamaktadır.",
       "source": "Birgün",
       "url": "https://www.birgun.net/ekonomi"
     }
